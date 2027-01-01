@@ -5,8 +5,29 @@
     <link>https://www.soccer.ru/</link>
     <description>RSS feed for Soccer</description>
     <language>ru-RU</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:55:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:07:47 +0000</lastBuildDate>
     <generator>Football RSS Mirror</generator>
+    <item>
+      <title>Дюков: "Почему не рассматриваем Кубок Америки? Изучаем другие возможности"</title>
+      <link>https://www.soccer.ru/news/1446379/dyukov-aleksandr-rossiya</link>
+      <guid isPermaLink="false">https://www.soccer.ru/news/1446379/dyukov-aleksandr-rossiya</guid>
+      <description />
+      <pubDate>Fri, 01 Jan 2027 17:59:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Агенту Тюкавину постоянно пишут сумасшедшие турки</title>
+      <link>https://www.soccer.ru/news/1446378/tyukavin-konstantin-dinamo</link>
+      <guid isPermaLink="false">https://www.soccer.ru/news/1446378/tyukavin-konstantin-dinamo</guid>
+      <description />
+      <pubDate>Fri, 01 Jan 2027 17:55:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Были звёздами только в «Оренбурге» и «Краснодаре». Топ-легионеры провалились в «Локо»</title>
+      <link>https://www.soccer.ru/blogs/record/1446377/vera-lukas-lokomotiv</link>
+      <guid isPermaLink="false">https://www.soccer.ru/blogs/record/1446377/vera-lukas-lokomotiv</guid>
+      <description>​Покинули клуб.</description>
+      <pubDate>Fri, 01 Jan 2027 13:25:02 +0000</pubDate>
+    </item>
     <item>
       <title>Модрич ещё не решил, останется ли в "Милане"</title>
       <link>https://www.soccer.ru/news/1446376/modrich-luka-milan</link>
@@ -104,34 +125,6 @@
       <guid isPermaLink="false">https://www.soccer.ru/news/1446363/massalyga-nikita-rotor</guid>
       <description>Переход Никиты Массалыги из «Спартака» в «Ротор» пока не получит развития, поскольку "красно-белые" не готовы расставаться с 19-летним полузащитником до появления подходящей замены. Москвичи рассчитывают приобрести нового футболиста на фланг либо добиться перехода Александра Головина, выступающего за «Монако». Только после усиления состава Массалыга может отправиться в «Ротор» на правах аренды...</description>
       <pubDate>Fri, 01 Jan 2027 08:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Алексис Санчес может вернуться в Чили</title>
-      <link>https://www.soccer.ru/news/1446362/sanches-aleksis-universidad-de-chili</link>
-      <guid isPermaLink="false">https://www.soccer.ru/news/1446362/sanches-aleksis-universidad-de-chili</guid>
-      <description />
-      <pubDate>Fri, 01 Jan 2027 05:42:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Лапорта назвал цели "Барселоны" в 2027 году</title>
-      <link>https://www.soccer.ru/news/1446361/laporta-zhoan-barselona</link>
-      <guid isPermaLink="false">https://www.soccer.ru/news/1446361/laporta-zhoan-barselona</guid>
-      <description />
-      <pubDate>Fri, 01 Jan 2027 05:36:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>"Эвертон" опережает "Арсенал" и МЮ с борьбе за форварда из Ла Лиги</title>
-      <link>https://www.soccer.ru/news/1446360/fernandes-roberto-everton</link>
-      <guid isPermaLink="false">https://www.soccer.ru/news/1446360/fernandes-roberto-everton</guid>
-      <description />
-      <pubDate>Fri, 01 Jan 2027 05:33:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Винисиус: "Нас ждёт прекрасный год, мы вновь будем побеждать"</title>
-      <link>https://www.soccer.ru/news/1446359/vinisius-zhunior-real</link>
-      <guid isPermaLink="false">https://www.soccer.ru/news/1446359/vinisius-zhunior-real</guid>
-      <description />
-      <pubDate>Fri, 01 Jan 2027 05:29:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
